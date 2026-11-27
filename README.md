@@ -2,7 +2,7 @@
 
 ## 使い方
 
-①[このサイト](https://sotomono.github.io/Flick-Code_DecryptionTool/) にアクセスしてください。
+①[このページ](https://sotomono.github.io/Flick-Code_DecryptionTool/) にアクセスしてください。
 
 ②暗号入力フォームが開かれますので、そこに解読したい暗号文を打ち込んでください。
 
